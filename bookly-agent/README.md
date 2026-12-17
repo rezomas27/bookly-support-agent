@@ -24,15 +24,4 @@ Browser chat → Worker → Durable Object (one per conversation: history + who 
 
 ## Run it
 
-```bash
-npm install
-npx wrangler login
-cp .dev.vars.example .dev.vars        # set ADMIN_TOKEN to any random string
-npm run db:migrate                    # create the D1 tables
-npm run dev                           # http://localhost:8787
-npm run setup                         # load demo orders and index the help center
-npm run scenarios                     # run the scripted test conversations
-```
-
-You also need a D1 database and a Vectorize index (`npx wrangler d1 create bookly-db`, `npx wrangler vectorize create bookly-docs --dimensions=768 --metric=cosine`). Put the D1 id in `wrangler.jsonc`.
-If your Cloudflare login has more than one account, set `CLOUDFLARE_ACCOUNT_ID` in `.env`.
+See [Run your own copy](../README.md#run-your-own-copy-optional) in the top-level README for the full setup, in order. To just try it, open the live demo link above.
