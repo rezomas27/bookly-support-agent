@@ -1,0 +1,6 @@
+{
+  "$schema": "../bookly-agent/node_modules/wrangler/config-schema.json",
+  "name": "bookly-deck",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
