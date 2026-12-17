@@ -4,7 +4,7 @@
 - [x] Scripted test conversations pass locally and live (`npm run scenarios`)
 - [x] Deployed: https://bookly-agent.sammy-mozer-305.workers.dev
 - [x] Deck: https://bookly-deck.sammy-mozer-305.workers.dev (← → to move, N for speaker notes)
-- [ ] Push to GitHub
+- [x] Pushed to GitHub: https://github.com/rezomas27/bookly-support-agent (private)
 - [ ] Record the 2-minute demo (run `npm run setup -- https://bookly-agent.sammy-mozer-305.workers.dev` first for fresh data)
 
 ## 2-minute demo script
